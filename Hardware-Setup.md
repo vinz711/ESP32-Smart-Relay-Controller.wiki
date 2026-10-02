@@ -18,7 +18,7 @@ The v3.2.8 release uses a 4-channel relay configuration controlled by an ESP32 d
 
 The validated hardware configuration uses four relay channels.
 
-![ESP32 4-Channel Relay Board](https://raw.githubusercontent.com/vinz711/ESP32-Smart-Relay-Controller/main/docs/images/esp32-4-channel-relay.jpg)
+![ESP32 Smart Relay Controller — 4-channel relay hardware](docs/esp32-4-channel-relay.jpg)
 
 ## Relay GPIO Mapping
 
