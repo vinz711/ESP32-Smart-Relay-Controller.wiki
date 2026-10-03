@@ -6,9 +6,36 @@ A Wi-Fi-enabled ESP32 relay controller with a responsive web dashboard, scheduli
 
 ## Current Stable Release
 
-**v3.2.8**
+### v3.2.8
 
-v3.2.8 is the validated **4-channel relay hardware baseline**.
+v3.2.8 remains the validated 4-channel hardware baseline.
+
+## Current Development Release
+
+### v3.2.9 — Smart Management UI
+
+v3.2.9 introduces the updated 4-channel Smart Management dashboard and associated firmware improvements.
+
+The release provides:
+
+- 4-channel relay control
+- AUTO / MANUAL modes
+- Multiple schedules
+- Weekday scheduling
+- Overnight schedules
+- Temporary manual control
+- Emergency OFF / Resume
+- Feeding / Maintenance pause
+- Runtime tracking
+- Power estimation
+- Persistent activity logging
+- Responsive desktop and mobile UI
+- Light and dark themes
+- Wi-Fi configuration
+- OTA updates
+- Backup / Restore
+
+v3.2.9 remains separate from the v3.3.0 8-channel development line.
 
 ### Hardware
 
