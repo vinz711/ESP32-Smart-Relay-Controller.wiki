@@ -86,10 +86,67 @@ The project follows:
 
 **Feature branch → Pull Request → CI build → Hardware testing → Merge → Release**
 
-Firmware or hardware-related changes should be validated on the actual 4-channel relay hardware before being included in a release.
+Firmware or hardware-related changes should be validated on the actual target relay hardware before being included in a release.
 
 ## Repository
 
 The source code, firmware, documentation, roadmap, and releases are maintained in the GitHub repository.
 
 **Stable baseline:** `v3.2.8`
+
+## 8-Channel Development Baseline — v3.3.0
+
+The repository now includes an 8-channel relay controller development baseline in `firmware/v3.3.0/`.
+
+v3.3.0 expands the controller from four to eight independently configurable relay channels while retaining the existing controller architecture and core functionality.
+
+### Current Status
+
+**v3.3.0 is a development and hardware-validation baseline.**
+
+The current stable release remains **v3.2.8**, which is the validated 4-channel hardware baseline.
+
+The 8-channel version must complete the hardware and CI validation cycle before becoming a stable release.
+
+### 8-Channel GPIO Mapping
+
+| Relay | ESP32 GPIO |
+|---:|---:|
+| Relay 1 | GPIO 19 |
+| Relay 2 | GPIO 18 |
+| Relay 3 | GPIO 5 |
+| Relay 4 | GPIO 17 |
+| Relay 5 | GPIO 32 |
+| Relay 6 | GPIO 33 |
+| Relay 7 | GPIO 25 |
+| Relay 8 | GPIO 14 |
+
+The 8-channel firmware uses an active-LOW relay board:
+
+- `LOW` = Relay ON
+- `HIGH` = Relay OFF
+
+### 8-Channel Features
+
+The development baseline includes:
+
+- 8-channel relay control
+- AUTO / MANUAL modes
+- Multiple schedules per relay
+- Weekday scheduling
+- Overnight schedules
+- Emergency ALL OFF
+- Emergency-state restoration
+- Runtime tracking
+- Power and energy estimation
+- Activity logging
+- Responsive desktop and mobile UI
+- Dark and light themes
+- Wi-Fi configuration
+- OTA update support
+
+### Validation Status
+
+The 8-channel controller is currently being validated against the physical 8-channel relay hardware.
+
+Until the validation cycle is complete, **v3.2.8 remains the stable release**.
